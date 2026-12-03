@@ -19,7 +19,7 @@ You need: 3 eggs, 25g butter, 60g mushrooms, 30g Gruyere, 1 tsp thyme leaves, sa
 2. Melt half the butter in a pan over medium-high heat. Fry the mushrooms 2 minutes until golden, then tip onto a plate.
 3. Melt the rest of the butter over medium heat until it smells nutty, 30 seconds. Pour in the eggs.
 4. Stir slowly with a spatula for 30 seconds, then leave to set for 20 seconds. Scatter mushrooms, cheese and thyme over one half.
-5. Fold, slide onto a plate, rest 30 seconds. Golden outside, soft and just set inside.
+5. Fold, take off the heat, slide onto a plate, rest 30 seconds. Golden outside, soft and just set inside.
 
 Variations: spinach and feta with lemon zest; smoky chorizo and Manchego.
 Tips: use room-temperature eggs; pull off the heat while still glossy; never cook past just set, or it turns rubbery.

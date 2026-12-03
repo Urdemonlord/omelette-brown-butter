@@ -8,6 +8,6 @@ One pan, 5 minutes: a 3-egg omelette in nutty brown butter with golden mushrooms
 
 > Brown-Butter Mushroom Omelette — one pan, 5 minutes
 
-891 characters, 893 bytes. `main.ts` writes it to `$MAKEFUN_OUTPUT_DIR/entry.txt` and fails loudly if the gate (1-1000 chars) ever breaks.
+910 characters, 912 bytes. `main.ts` writes it to `$MAKEFUN_OUTPUT_DIR/entry.txt` and fails loudly if the gate (1-1000 chars) ever breaks.
 
 Competition: [One Pan, One Perfect Omelette](https://make.fun/bounty/u-rainaaprilia-one-pan-one-perfect-omelette-dcc35a93) ($2, winner takes all).
